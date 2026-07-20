@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chanchal Kumar Mandal — Production &amp; Industrial Engineer</title>
+<meta name="description" content="Portfolio of Chanchal Kumar Mandal — B.Tech (Hons) Production & Industrial Engineering, NIT Jamshedpur. MIS dashboards for blast furnace operations, manufacturing process optimization, and logistics network design.">
+<meta property="og:title" content="Chanchal Kumar Mandal — Production & Industrial Engineer">
+<meta property="og:description" content="Manufacturing process optimization, supply chain network design, and industrial analytics — from the shop floor to the control room.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="chanchal-photo.jpg">
+<meta name="theme-color" content="#050816">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23050816'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' text-anchor='middle' fill='%233B82F6'%3ECK%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="chanchal-photo.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Chanchal Kumar Mandal",
+  "jobTitle": "Production & Industrial Engineering Undergraduate",
+  "email": "mailto:2023ugpi038@nitjsr.ac.in",
+  "url": "https://github.com/Chanchal-2601",
+  "sameAs": ["https://github.com/Chanchal-2601", "https://www.linkedin.com/in/chanchalkumarmandal"],
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "National Institute of Technology, Jamshedpur"
+  },
+  "knowsAbout": ["MIS Development", "Manufacturing Processes", "Supply Chain Management", "Operations Research", "Power BI", "Python", "SQL", "IBM CPLEX", "anyLogistix"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ================= TOKENS ================= */
+:root{
+  --bg-0:#050816; --bg-1:#0A0F1F;
+  --card-0:#10151F; --card-1:#161D2C;
+  --steel:#2A3345;
+  --accent:#3B82F6; --accent-2:#06B6D4;
+  --success:#10B981;
+  --text-hi:#F1F5F9; --text-lo:#8B95A7;
+  --line:rgba(148,163,184,0.14); --line-strong:rgba(59,130,246,0.4);
+  --grid:rgba(59,130,246,0.07);
+  --font-d:'Space Grotesk',sans-serif; --font-b:'Inter',sans-serif; --font-m:'JetBrains Mono',monospace;
+  --shadow:0 25px 70px -25px rgba(0,0,0,0.65);
+  --radius:14px;
+}
+html[data-theme="light"]{
+  --bg-0:#EEF1F6; --bg-1:#E3E8F0; --card-0:#FFFFFF; --card-1:#F3F6FA;
+  --steel:#CBD5E1; --text-hi:#0B1120; --text-lo:#54607A;
+  --line:rgba(15,23,42,0.10); --line-strong:rgba(59,130,246,0.4); --grid:rgba(59,130,246,0.08);
+  --shadow:0 25px 60px -30px rgba(15,23,42,0.3);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;}
+}
+body{
+  background:var(--bg-0);color:var(--text-hi);font-family:var(--font-b);line-height:1.6;overflow-x:hidden;
+  transition:background-color .4s ease,color .4s ease;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+section{position:relative;padding:130px 24px;}
+.wrap{max-width:1180px;margin:0 auto;}
+::selection{background:var(--accent);color:#fff;}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:4px;}
+.icon{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+
+.skip-link{position:absolute;left:12px;top:-60px;z-index:2000;background:var(--card-0);border:1px solid var(--accent-2);
+  color:var(--text-hi);font-family:var(--font-m);font-size:12.5px;padding:10px 16px;border-radius:8px;transition:top .2s;}
+.skip-link:focus{top:12px;}
+
+/* ================= PROGRESS ================= */
+#progress{position:fixed;top:0;left:0;height:3px;width:0%;z-index:1001;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .1s linear;}
+
+/* ================= LOADER ================= */
+#loader{position:fixed;inset:0;z-index:9999;background:var(--bg-0);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:18px;transition:opacity .5s ease,visibility .5s ease;}
+#loader.hide{opacity:0;visibility:hidden;}
+#loaderLog{font-family:var(--font-m);font-size:11.5px;color:var(--text-lo);letter-spacing:.08em;text-align:center;}
+.loader-bar{width:200px;height:2px;background:var(--line);position:relative;overflow:hidden;border-radius:2px;}
+.loader-bar::after{content:"";position:absolute;left:-40%;top:0;bottom:0;width:40%;
+  background:linear-gradient(90deg,transparent,var(--accent),var(--accent-2),transparent);animation:slide 1.1s ease-in-out infinite;}
+@keyframes slide{0%{left:-40%;}100%{left:100%;}}
+
+/* ================= EYEBROW / SHEET LABEL ================= */
+.sheet-label{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-m);font-size:12px;
+  letter-spacing:.14em;color:var(--accent-2);text-transform:uppercase;margin-bottom:18px;}
+.sheet-label::before{content:"";width:22px;height:1px;background:var(--accent-2);}
+.section-title{font-family:var(--font-d);font-weight:600;font-size:clamp(28px,4vw,42px);letter-spacing:-.01em;margin-bottom:14px;}
+.section-sub{color:var(--text-lo);max-width:620px;font-size:15.5px;margin-bottom:56px;}
+
+/* ================= NAV ================= */
+header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:16px 24px;border-bottom:1px solid transparent;
+  transition:background-color .3s ease,border-color .3s ease,backdrop-filter .3s ease;}
+header.scrolled{background:rgba(5,8,22,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+html[data-theme="light"] header.scrolled{background:rgba(238,241,246,.82);}
+nav{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;}
+.logo{font-family:var(--font-m);font-weight:600;font-size:15px;border:1px solid var(--line-strong);
+  padding:6px 12px;border-radius:8px;letter-spacing:.05em;position:relative;}
+.logo span{color:var(--accent-2);}
+.logo::after{content:"";position:absolute;top:-3px;right:-3px;width:5px;height:5px;border-radius:50%;
+  background:var(--success);box-shadow:0 0 0 3px rgba(16,185,129,.2);animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+.nav-links{display:flex;gap:28px;font-size:13px;font-family:var(--font-m);}
+.nav-links a{color:var(--text-lo);position:relative;padding-bottom:4px;transition:color .25s;}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1.5px;background:var(--accent-2);transition:width .25s;}
+.nav-links a:hover,.nav-links a.active{color:var(--text-hi);}
+.nav-links a.active::after{width:100%;}
+.nav-actions{display:flex;align-items:center;gap:14px;}
+.theme-toggle{width:38px;height:38px;border-radius:50%;border:1px solid var(--line-strong);background:var(--card-0);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--text-hi);transition:transform .3s,background .3s;}
+.theme-toggle:hover{transform:rotate(25deg);}
+.menu-btn{display:none;background:none;border:none;color:var(--text-hi);cursor:pointer;}
+.mobile-panel{position:fixed;top:0;right:0;height:100vh;width:78%;max-width:320px;background:var(--bg-1);
+  border-left:1px solid var(--line);z-index:1002;transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.9,.3,1);
+  padding:90px 30px;display:flex;flex-direction:column;gap:26px;}
+.mobile-panel.open{transform:translateX(0);}
+.mobile-panel a{font-family:var(--font-m);font-size:15px;color:var(--text-lo);}
+.mobile-panel .close-btn{position:absolute;top:26px;right:26px;background:none;border:none;color:var(--text-hi);cursor:pointer;}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:1001;opacity:0;visibility:hidden;transition:opacity .3s;}
+.scrim.show{opacity:1;visibility:visible;}
+
+/* ================= BUTTONS ================= */
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-m);font-size:13px;letter-spacing:.04em;
+  padding:14px 26px;border-radius:9px;cursor:pointer;border:1px solid transparent;position:relative;
+  transition:box-shadow .25s ease,border-color .25s ease,background .25s ease,transform .15s ease;}
+.btn:active{transform:scale(.97);}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 10px 24px -12px rgba(59,130,246,.5);}
+.btn-primary:hover{box-shadow:0 14px 30px -12px rgba(59,130,246,.65);}
+.btn-ghost{border-color:var(--line-strong);color:var(--text-hi);background:transparent;}
+.btn-ghost:hover{border-color:var(--accent-2);background:rgba(6,182,212,.06);}
+
+/* ================= HERO ================= */
+#hero{padding-top:170px;padding-bottom:90px;min-height:100vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;}
+#hero .wrap{width:100%;}
+#heroCanvas{position:absolute;inset:0;z-index:0;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 30%,#000 40%,transparent 85%);
+  mask-image:radial-gradient(ellipse 80% 60% at 50% 30%,#000 40%,transparent 85%);}
+
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:2;}
+.hero-eyebrow{font-family:var(--font-m);color:var(--accent-2);font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  margin-bottom:22px;display:flex;align-items:center;gap:10px;}
+.hero-eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--success);box-shadow:0 0 0 4px rgba(16,185,129,.18);animation:pulse 2s infinite;}
+.hero-name{font-family:var(--font-d);font-weight:700;font-size:clamp(38px,5.4vw,64px);line-height:1.05;letter-spacing:-.02em;}
+.hero-name .accent{background:linear-gradient(135deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero-role{margin-top:20px;font-family:var(--font-m);font-size:16px;color:var(--text-lo);min-height:26px;}
+.hero-role .cursor{color:var(--accent-2);animation:blink 1s step-start infinite;}
+@keyframes blink{50%{opacity:0;}}
+.hero-desc{margin-top:24px;color:var(--text-lo);max-width:520px;font-size:15.5px;}
+.hero-ctas{margin-top:38px;display:flex;gap:16px;flex-wrap:wrap;}
+.hero-socials{margin-top:36px;display:flex;gap:14px;}
+.social-btn{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);display:flex;align-items:center;
+  justify-content:center;color:var(--text-lo);transition:all .25s ease;background:var(--card-0);}
+.social-btn:hover{color:var(--accent-2);border-color:var(--accent-2);transform:translateY(-3px);}
+
+.hero-photo-wrap{position:relative;display:flex;justify-content:center;}
+.photo-frame{position:relative;width:100%;max-width:360px;border-radius:18px;overflow:hidden;
+  border:1px solid var(--line-strong);box-shadow:var(--shadow);aspect-ratio:4/5;
+  transition:transform .3s ease;}
+.photo-frame:hover{transform:translateY(-4px);}
+.photo-frame img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05) contrast(1.03);}
+.photo-frame::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,8,22,.75) 100%);}
+.corner-tick{position:absolute;width:18px;height:18px;border-color:var(--accent-2);z-index:2;}
+.ct-tl{top:-1px;left:-1px;border-top:2px solid;border-left:2px solid;border-top-left-radius:6px;}
+.ct-br{bottom:-1px;right:-1px;border-bottom:2px solid;border-right:2px solid;border-bottom-right-radius:6px;}
+.photo-tag{position:absolute;bottom:16px;left:16px;right:16px;font-family:var(--font-m);font-size:11px;color:#F1F5F9;
+  background:rgba(5,8,22,.55);backdrop-filter:blur(6px);padding:8px 12px;border-radius:8px;border:1px solid var(--line);
+  letter-spacing:.03em;z-index:2;}
+
+/* ================= HERO GAUGES ================= */
+.gauge-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:74px;padding-top:38px;
+  border-top:1px solid var(--line);position:relative;z-index:2;}
+.gauge{display:flex;flex-direction:column;align-items:flex-start;gap:4px;}
+.gauge-ring-wrap{position:relative;width:82px;height:82px;}
+.gauge-ring-wrap svg{width:100%;height:100%;transform:rotate(-90deg);}
+.gauge-track{fill:none;stroke:var(--line);stroke-width:6;}
+.gauge-fill{fill:none;stroke:url(#gaugeGrad);stroke-width:6;stroke-linecap:round;}
+.gauge-center{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-d);font-weight:700;font-size:15px;}
+.gauge-label{font-family:var(--font-m);font-size:10.5px;color:var(--text-lo);letter-spacing:.05em;text-transform:uppercase;margin-top:6px;}
+.gauge-note{font-family:var(--font-m);font-size:10px;color:var(--text-lo);opacity:.8;}
+.stat-plain .stat-num{font-family:var(--font-d);font-weight:700;font-size:34px;height:82px;display:flex;align-items:center;}
+.stat-plain .stat-num .plus{color:var(--accent-2);}
+
+/* ================= REVEAL ================= */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+/* ================= CARD ================= */
+.card{background:var(--card-0);border:1px solid var(--line);border-radius:var(--radius);padding:28px;position:relative;
+  transition:border-color .3s ease,box-shadow .3s ease,transform .3s ease;}
+.card::before,.card::after{content:"";position:absolute;width:12px;height:12px;border-color:var(--line-strong);opacity:0;transition:opacity .3s ease;}
+.card::before{top:8px;left:8px;border-top:1.5px solid;border-left:1.5px solid;}
+.card::after{bottom:8px;right:8px;border-bottom:1.5px solid;border-right:1.5px solid;}
+.card:hover{border-color:var(--line-strong);box-shadow:var(--shadow);transform:translateY(-3px);}
+.card:hover::before,.card:hover::after{opacity:1;}
+
+/* ================= ABOUT ================= */
+.about-text p{color:var(--text-lo);margin-bottom:18px;font-size:15.5px;max-width:860px;}
+.strength-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px;}
+.strength{padding:16px;border:1px solid var(--line);border-radius:10px;font-size:13.5px;}
+.strength b{display:block;font-family:var(--font-d);font-size:15px;margin-bottom:4px;}
+
+/* ================= TIMELINE ================= */
+.pline{position:relative;padding-left:38px;}
+.pline::before{content:"";position:absolute;left:8px;top:4px;bottom:4px;width:1.5px;background:var(--line-strong);}
+.t-item{position:relative;padding-bottom:44px;}
+.t-item:last-child{padding-bottom:0;}
+.t-dot{position:absolute;left:-38px;top:4px;width:15px;height:15px;border-radius:50%;background:var(--bg-0);
+  border:2px solid var(--accent-2);display:flex;align-items:center;justify-content:center;}
+.t-dot::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent-2);}
+.t-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline;}
+.t-title{font-family:var(--font-d);font-weight:600;font-size:19px;}
+.t-date{font-family:var(--font-m);font-size:12px;color:var(--accent-2);}
+.t-sub{color:var(--text-lo);font-size:14px;margin-top:4px;}
+.t-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;}
+.chip{font-family:var(--font-m);font-size:11px;padding:5px 10px;border:1px solid var(--line);border-radius:20px;color:var(--text-lo);}
+.t-body{color:var(--text-lo);font-size:14px;margin-top:12px;max-width:640px;}
+
+/* ================= SKILLS ================= */
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.skill-card h4{font-family:var(--font-m);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-2);margin-bottom:18px;}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:9px;}
+.tag{font-size:13px;padding:8px 13px;border-radius:8px;background:var(--card-1);border:1px solid var(--line);transition:all .25s;}
+.tag:hover{border-color:var(--accent-2);color:var(--accent-2);transform:translateY(-2px);}
+
+/* ================= SPEC SHEET (experience) ================= */
+.spec-sheet{border:1px solid var(--line-strong);border-radius:var(--radius);overflow:hidden;background:var(--card-0);}
+.spec-head{display:flex;justify-content:space-between;align-items:center;padding:22px 28px;border-bottom:1px solid var(--line);
+  flex-wrap:wrap;gap:10px;background:var(--card-1);}
+.spec-head h3{font-family:var(--font-d);font-size:22px;}
+.spec-head span{font-family:var(--font-m);font-size:12px;color:var(--accent-2);}
+.spec-body{padding:28px;}
+.spec-body p{color:var(--text-lo);font-size:14.5px;margin-bottom:20px;max-width:700px;}
+.metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px;}
+.metric{border:1px solid var(--line);border-radius:10px;padding:16px;font-family:var(--font-m);}
+.metric .from{color:var(--text-hi);font-size:16px;font-weight:600;}
+.metric .arrow{color:var(--accent-2);margin:0 6px;}
+.metric .to{color:var(--success);font-weight:600;}
+.metric .m-label{display:block;color:var(--text-lo);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;margin-top:8px;}
+.exposure-row{display:flex;flex-wrap:wrap;gap:9px;}
+
+/* ================= PROJECTS ================= */
+.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.proj-featured{grid-column:1/-1;}
+.proj-featured .metric-row{margin:18px 0 4px;}
+.btn-sm{padding:10px 18px;font-size:12px;}
+.proj-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;}
+.proj-status.blue{border-color:var(--accent-2);color:var(--accent-2);}
+.proj-card{display:flex;flex-direction:column;height:100%;}
+.proj-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;}
+.proj-icon{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,rgba(59,130,246,.18),rgba(6,182,212,.18));
+  display:flex;align-items:center;justify-content:center;font-family:var(--font-m);color:var(--accent-2);font-size:13px;font-weight:600;}
+.proj-status{font-family:var(--font-m);font-size:10.5px;padding:5px 10px;border-radius:20px;border:1px solid var(--success);
+  color:var(--success);text-transform:uppercase;letter-spacing:.05em;}
+.proj-title{font-family:var(--font-d);font-weight:600;font-size:19px;margin-bottom:10px;}
+.proj-desc{color:var(--text-lo);font-size:14px;margin-bottom:16px;flex:1;}
+.proj-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;}
+
+/* ================= LEADERSHIP ================= */
+.lead-grid{display:grid;gap:18px;}
+.lead-card{display:grid;grid-template-columns:70px 1fr;gap:22px;align-items:flex-start;}
+.lead-num{font-family:var(--font-m);font-size:26px;color:var(--line-strong);font-weight:600;}
+.lead-title{font-family:var(--font-d);font-size:18px;font-weight:600;}
+.lead-org{color:var(--accent-2);font-size:13.5px;margin-top:2px;font-family:var(--font-m);}
+.lead-date{color:var(--text-lo);font-size:12px;font-family:var(--font-m);margin-top:4px;}
+.lead-desc{color:var(--text-lo);font-size:14px;margin-top:10px;max-width:680px;}
+
+/* ================= ACHIEVEMENTS ================= */
+.ach-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+.ach-card{display:flex;gap:18px;}
+.ach-icon{width:48px;height:48px;flex-shrink:0;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:flex;align-items:center;justify-content:center;color:#fff;}
+.ach-title{font-family:var(--font-d);font-weight:600;font-size:16.5px;margin-bottom:6px;}
+.ach-desc{color:var(--text-lo);font-size:13.5px;}
+.ach-date{font-family:var(--font-m);font-size:11px;color:var(--accent-2);margin-top:8px;display:inline-block;}
+
+/* ================= CONTACT ================= */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;}
+.contact-panel{border:1px solid var(--line);border-radius:var(--radius);padding:6px;background:var(--card-0);position:relative;}
+.contact-list{display:flex;flex-direction:column;gap:14px;padding:8px;}
+.contact-row{display:flex;align-items:center;gap:16px;padding:16px;border:1px solid var(--line);border-radius:12px;transition:border-color .25s;}
+.contact-row:hover{border-color:var(--accent-2);}
+.c-icon{width:40px;height:40px;border-radius:9px;background:var(--card-1);display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;color:var(--accent-2);font-family:var(--font-m);font-size:13px;font-weight:600;}
+.c-label{font-family:var(--font-m);font-size:10.5px;color:var(--text-lo);text-transform:uppercase;letter-spacing:.06em;}
+.c-value{font-size:14.5px;margin-top:2px;}
+.form-group{margin-bottom:18px;}
+.form-group label{display:block;font-family:var(--font-m);font-size:11px;color:var(--text-lo);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;}
+.form-group input,.form-group textarea{width:100%;background:var(--card-1);border:1px solid var(--line);border-radius:9px;
+  padding:13px 15px;color:var(--text-hi);font-family:var(--font-b);font-size:14px;transition:border-color .25s;}
+.form-group input:focus,.form-group textarea:focus{border-color:var(--accent-2);}
+.form-group textarea{resize:vertical;min-height:110px;}
+#formStatus{font-family:var(--font-m);font-size:12px;color:var(--success);margin-top:12px;min-height:16px;}
+
+/* ================= FOOTER ================= */
+footer{padding:50px 24px 34px;border-top:1px solid var(--line);}
+.footer-grid{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;max-width:1180px;margin:0 auto;}
+.footer-links{display:flex;gap:24px;font-family:var(--font-m);font-size:12.5px;color:var(--text-lo);flex-wrap:wrap;}
+.footer-note{font-family:var(--font-m);font-size:11.5px;color:var(--text-lo);}
+
+/* ================= BACK TO TOP ================= */
+#toTop{position:fixed;bottom:26px;right:26px;width:46px;height:46px;border-radius:50%;background:var(--card-0);
+  border:1px solid var(--line-strong);color:var(--accent-2);display:flex;align-items:center;justify-content:center;
+  cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s ease;z-index:900;}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+
+/* ================= COMMAND PALETTE ================= */
+.kbd-btn{display:flex;align-items:center;gap:8px;height:38px;font-family:var(--font-m);font-size:12px;color:var(--text-lo);
+  border:1px solid var(--line);padding:8px 12px;border-radius:8px;background:var(--card-0);cursor:pointer;transition:border-color .25s;}
+.kbd-btn:hover{border-color:var(--accent-2);color:var(--text-hi);}
+.kbd-btn kbd{font-family:var(--font-m);font-size:10.5px;padding:2px 6px;border:1px solid var(--line);border-radius:4px;background:var(--card-1);}
+#cmdOverlay{position:fixed;inset:0;background:rgba(2,4,12,.65);backdrop-filter:blur(4px);z-index:2000;
+  display:flex;align-items:flex-start;justify-content:center;padding-top:12vh;opacity:0;visibility:hidden;transition:opacity .25s ease;}
+#cmdOverlay.open{opacity:1;visibility:visible;}
+#cmdPalette{width:92%;max-width:560px;background:var(--card-0);border:1px solid var(--line);border-radius:14px;
+  box-shadow:var(--shadow);overflow:hidden;transform:translateY(-14px);transition:transform .25s ease;}
+#cmdOverlay.open #cmdPalette{transform:translateY(0);}
+#cmdInputWrap{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line);}
+#cmdInputWrap svg{color:var(--accent-2);flex-shrink:0;}
+#cmdInput{flex:1;background:none;border:none;outline:none;color:var(--text-hi);font-family:var(--font-b);font-size:15px;}
+#cmdInput::placeholder{color:var(--text-lo);}
+#cmdList{max-height:340px;overflow-y:auto;padding:8px;}
+.cmd-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:9px;
+  cursor:pointer;font-size:14px;color:var(--text-lo);}
+.cmd-item .cmd-left{display:flex;align-items:center;gap:12px;}
+.cmd-item .cmd-icon{width:30px;height:30px;border-radius:8px;background:var(--card-1);display:flex;align-items:center;justify-content:center;color:var(--accent-2);flex-shrink:0;}
+.cmd-item span.label{color:var(--text-hi);font-size:14px;}
+.cmd-item .cmd-tag{font-family:var(--font-m);font-size:10.5px;color:var(--text-lo);}
+.cmd-item.active{background:var(--card-1);}
+.cmd-empty{padding:24px;text-align:center;color:var(--text-lo);font-family:var(--font-m);font-size:12.5px;}
+.cmd-footer{display:flex;gap:16px;padding:10px 18px;border-top:1px solid var(--line);font-family:var(--font-m);font-size:10.5px;color:var(--text-lo);}
+.cmd-footer kbd{border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-right:4px;}
+
+/* ================= TOAST ================= */
+#toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(20px);z-index:2100;
+  background:var(--card-0);border:1px solid var(--accent-2);color:var(--text-hi);font-family:var(--font-m);font-size:12.5px;
+  padding:12px 20px;border-radius:10px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .3s ease;display:flex;align-items:center;gap:8px;}
+#toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0);}
+#toast .dotok{width:6px;height:6px;border-radius:50%;background:var(--success);}
+
+/* ================= COPY BUTTON ================= */
+.copy-btn{margin-left:auto;width:30px;height:30px;border-radius:7px;border:1px solid var(--line);background:var(--card-1);
+  color:var(--text-lo);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s;flex-shrink:0;}
+.copy-btn:hover{color:var(--accent-2);border-color:var(--accent-2);}
+.contact-row{position:relative;}
+
+/* ================= BEFORE/AFTER SLIDER ================= */
+.ba-wrap{margin-top:6px;margin-bottom:22px;}
+.ba-label-row{display:flex;justify-content:space-between;font-family:var(--font-m);font-size:11px;color:var(--text-lo);margin-bottom:10px;text-transform:uppercase;letter-spacing:.05em;}
+.ba-slider{position:relative;height:150px;border-radius:12px;overflow:hidden;border:1px solid var(--line);cursor:ew-resize;user-select:none;}
+.ba-layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;}
+.ba-after{background:
+    repeating-linear-gradient(115deg,rgba(6,182,212,.10) 0 2px,transparent 2px 6px),
+    linear-gradient(135deg,#0d1a2b,#132437);}
+.ba-before{background:
+    repeating-linear-gradient(75deg,rgba(148,163,184,.35) 0 3px,transparent 3px 9px),
+    repeating-linear-gradient(15deg,rgba(59,130,246,.15) 0 5px,transparent 5px 11px),
+    linear-gradient(135deg,#1a2030,#20283a);
+  clip-path:inset(0 50% 0 0);}
+.ba-tag{font-family:var(--font-m);font-size:11px;padding:5px 12px;border-radius:20px;background:rgba(5,8,22,.6);border:1px solid var(--line);color:#F1F5F9;}
+.ba-tag b{color:var(--accent-2);}
+.ba-handle{position:absolute;top:0;bottom:0;left:50%;width:0;transform:translateX(-50%);pointer-events:none;}
+.ba-handle::before{content:"";position:absolute;top:0;bottom:0;left:0;width:2px;background:var(--accent-2);}
+.ba-grip{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;
+  background:var(--accent-2);display:flex;align-items:center;justify-content:center;color:#04121a;box-shadow:var(--shadow);}
+#baRange{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;}
+
+/* ================= EXPANDABLE PROJECT CARDS ================= */
+.expand-btn{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-m);font-size:11.5px;color:var(--accent-2);
+  background:none;border:none;cursor:pointer;padding:0;margin-top:14px;}
+.expand-btn svg{transition:transform .3s ease;}
+.expand-btn.open svg{transform:rotate(180deg);}
+.proj-detail{max-height:0;overflow:hidden;transition:max-height .4s ease;}
+.proj-detail.open{max-height:400px;}
+.proj-detail-inner{padding-top:16px;margin-top:14px;border-top:1px solid var(--line);display:grid;gap:12px;}
+.pd-row b{display:block;font-family:var(--font-m);font-size:10.5px;color:var(--accent-2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px;}
+.pd-row p{color:var(--text-lo);font-size:13.5px;}
+
+/* ================= SKILL TAG PULSE (cross-link) ================= */
+.tag{cursor:pointer;}
+.proj-card.pulse-highlight{animation:pulseHighlight 1s ease;}
+@keyframes pulseHighlight{0%,100%{border-color:var(--line);}40%{border-color:var(--accent-2);}}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:900px){
+  .nav-links{display:none;}
+  .menu-btn{display:block;}
+  .hero-grid,.contact-grid{grid-template-columns:1fr;}
+  .strength-grid{grid-template-columns:1fr 1fr;}
+  .hero-photo-wrap{order:-1;}
+  .photo-frame{max-width:280px;margin:0 auto;}
+  .skills-grid,.projects-grid,.ach-grid,.metric-row{grid-template-columns:1fr;}
+  .gauge-row{grid-template-columns:repeat(2,1fr);row-gap:26px;}
+  section{padding:90px 20px;}
+  #hero{padding-top:120px;}
+  .gauge-row{margin-top:48px;padding-top:30px;}
+  .kbd-btn kbd{display:none;}
+  .ba-slider{height:120px;}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#hero">Skip to content</a>
+
+<!-- SVG ICON SPRITE -->
+<svg style="display:none">
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M3 6l9 7 9-7"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v4a5 5 0 0 1-10 0z"/><path d="M7 5H4a3 3 0 0 0 3 4"/><path d="M17 5h3a3 3 0 0 1-3 4"/></symbol>
+  <symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20"/><path d="M9 3l3 6 3-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><path d="M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-7.58 7-12a7 7 0 1 0-14 0c0 4.42 7 12 7 12z"/><circle cx="12" cy="9" r="2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+  <symbol id="i-hash" viewBox="0 0 24 24"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></symbol>
+</svg>
+
+<div id="progress"></div>
+
+<div id="loader">
+  <div class="logo">CK<span>M</span></div>
+  <div id="loaderLog">Loading portfolio…</div>
+  <div class="loader-bar"></div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+
+<div id="cmdOverlay">
+  <div id="cmdPalette">
+    <div id="cmdInputWrap">
+      <svg class="icon" width="17" height="17"><use href="#i-search"/></svg>
+      <input id="cmdInput" type="text" placeholder="Jump to a section, or run a command…" autocomplete="off">
+    </div>
+    <div id="cmdList"></div>
+    <div class="cmd-footer"><span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span><span><kbd>↵</kbd> Select</span><span><kbd>Esc</kbd> Close</span></div>
+  </div>
+</div>
+
+<div id="toast"><span class="dotok"></span><span id="toastMsg">Copied</span></div>
+
+<header id="siteHeader">
+  <nav aria-label="Primary">
+    <a href="#hero" class="logo">CK<span>M</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" data-nav>About</a></li>
+      <li><a href="#education" data-nav>Education</a></li>
+      <li><a href="#skills" data-nav>Skills</a></li>
+      <li><a href="#experience" data-nav>Experience</a></li>
+      <li><a href="#projects" data-nav>Projects</a></li>
+      <li><a href="#leadership" data-nav>Leadership</a></li>
+      <li><a href="#contact" data-nav>Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="kbd-btn" id="cmdTrigger" aria-label="Open command menu">Quick nav <kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><svg class="icon" width="16" height="16"><use href="#i-moon"/></svg></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><svg class="icon" width="22" height="22"><use href="#i-menu"/></svg></button>
+    </div>
+  </nav>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <button class="close-btn" id="closeBtn" aria-label="Close menu"><svg class="icon" width="20" height="20"><use href="#i-close"/></svg></button>
+  <a href="#about" data-nav>About</a>
+  <a href="#education" data-nav>Education</a>
+  <a href="#skills" data-nav>Skills</a>
+  <a href="#experience" data-nav>Experience</a>
+  <a href="#projects" data-nav>Projects</a>
+  <a href="#leadership" data-nav>Leadership</a>
+  <a href="#achievements" data-nav>Achievements</a>
+  <a href="#contact" data-nav>Contact</a>
+</div>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<section id="hero">
+  <div id="heroCanvas"></div>
+
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-eyebrow"><span class="dot"></span> AVAILABLE FOR INTERNSHIPS &amp; FULL-TIME ROLES · 2027</div>
+      <h1 class="hero-name">Chanchal Kumar<br><span class="accent">Mandal</span></h1>
+      <div class="hero-role"><span id="typeText"></span><span class="cursor">|</span></div>
+      <p class="hero-desc">B.Tech (Hons) student in Production &amp; Industrial Engineering at NIT Jamshedpur. I work at the intersection of the shop floor and the control room — building MIS dashboards for blast furnace operations, optimizing CNC processes, and modeling logistics networks in IBM CPLEX.</p>
+      <div class="hero-ctas">
+        <a href="Chanchal-Kumar-Mandal-Resume.pdf" download class="btn btn-primary">Download Resume <svg class="icon" width="14" height="14"><use href="#i-download"/></svg></a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a class="social-btn" href="mailto:2023ugpi038@nitjsr.ac.in" aria-label="Email" title="Email"><svg class="icon" width="17" height="17"><use href="#i-mail"/></svg></a>
+        <a class="social-btn" href="https://www.linkedin.com/in/chanchalkumarmandal" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn" style="font-family:var(--font-m);font-weight:700;font-size:13px;">in</a>
+        <a class="social-btn" href="https://github.com/Chanchal-2601" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="icon" width="17" height="17"><use href="#i-github"/></svg></a>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap">
+      <div class="photo-frame">
+        <div class="corner-tick ct-tl"></div>
+        <div class="corner-tick ct-br"></div>
+        <img src="chanchal-photo.jpg" alt="Chanchal Kumar Mandal" fetchpriority="high">
+        <div class="photo-tag">NIT JAMSHEDPUR · CLASS OF 2027</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap gauge-row">
+    <div class="gauge reveal">
+      <div class="gauge-ring-wrap">
+        <svg viewBox="0 0 120 120">
+          <defs><linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient></defs>
+          <circle class="gauge-track" cx="60" cy="60" r="50"/>
+          <circle class="gauge-fill" cx="60" cy="60" r="50" data-value="8.1" data-max="10" style="stroke-dasharray:314.159;stroke-dashoffset:314.159"/>
+        </svg>
+        <div class="gauge-center"><span class="g-num">0</span></div>
+      </div>
+      <div class="gauge-label">CGPA / 10</div>
+      <div class="gauge-note">NIT Jamshedpur</div>
+    </div>
+    <div class="gauge reveal">
+      <div class="gauge-ring-wrap">
+        <svg viewBox="0 0 120 120">
+          <circle class="gauge-track" cx="60" cy="60" r="50"/>
+          <circle class="gauge-fill" cx="60" cy="60" r="50" data-value="40" data-max="100" style="stroke-dasharray:314.159;stroke-dashoffset:314.159"/>
+        </svg>
+        <div class="gauge-center"><span class="g-num">0</span><span style="font-size:11px;">%</span></div>
+      </div>
+      <div class="gauge-label">Machining Time Cut</div>
+      <div class="gauge-note">Tega McNally, CNC</div>
+    </div>
+    <div class="gauge stat-plain reveal">
+      <div class="stat-num"><span data-count="40">0</span><span class="plus">+</span></div>
+      <div class="gauge-label">BF-2 Parameters Monitored</div>
+      <div class="gauge-note">Jindal Steel MIS</div>
+    </div>
+    <div class="gauge stat-plain reveal">
+      <div class="stat-num"><span data-count="26">0</span><span class="plus">+</span></div>
+      <div class="gauge-label">Teams Coordinated</div>
+      <div class="gauge-note">Inter NIT Sports Meet</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="wrap">
+    <div class="sheet-label">ABOUT</div>
+    <h2 class="section-title reveal">Bridging manufacturing operations and data-driven decision making</h2>
+    <p class="section-sub reveal">A quick profile of how I think, what I've trained in, and where I've applied it.</p>
+
+    <div class="about-flow">
+      <div class="about-text reveal">
+        <p>I'm currently pursuing my B.Tech (Hons) in Production and Industrial Engineering at NIT Jamshedpur, graduating in 2027. My focus is on applying industrial engineering and operations research to real manufacturing and supply chain problems — not just in theory, but on an actual shop floor.</p>
+        <p>Most recently, I interned at Jindal Steel Limited (Angul, Odisha), where I developed a web-based Management Information System for Blast Furnace&ndash;2 — an interactive dashboard with 11 functional modules monitoring 40+ operational parameters, automating KPI visualization and reducing dependence on manual Excel-based reviews. Before that, vocational training at Tega McNally Minerals put me on the shop floor, optimizing CNC machining for a Ball Mill's Integral Pinion Shaft: 40% less machining time, surface finish improved from Ra 1.4&nbsp;µm to 0.48&nbsp;µm.</p>
+        <p>On the research side, I've been building a real-time IoT-enabled logistics optimization framework since August 2025 (IBM CPLEX, anyLogistix, MILP), and I hold an IIPA-II (Institute Innovation Project Assistance) grant for Highway Runners, a truck-load optimization model. Outside of technical work, I've taken on content and sponsorship-facing leadership roles at NIT Jamshedpur — from heading content for Unnat Bharat Abhiyan to coordinating corporate sponsorships for a 26-team, 26-NIT sports meet.</p>
+        <div class="strength-grid">
+          <div class="strength"><b>Analytical Rigor</b>Operations research, MILP, statistics</div>
+          <div class="strength"><b>Shop-Floor Fluency</b>CNC, tool room, assembly, PPC</div>
+          <div class="strength"><b>Data &amp; BI</b>Power BI, SQL, Python, Excel</div>
+          <div class="strength"><b>Cross-Team Delivery</b>Sponsorships, events, coordination</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education">
+  <div class="wrap">
+    <div class="sheet-label">EDUCATION</div>
+    <h2 class="section-title reveal">Academic record</h2>
+    <p class="section-sub reveal">CBSE schooling in Patna, followed by Production &amp; Industrial Engineering at an Institute of National Importance.</p>
+
+    <div class="pline">
+      <div class="t-item reveal">
+        <div class="t-dot"></div>
+        <div class="t-head">
+          <h3 class="t-title">National Institute of Technology, Jamshedpur</h3>
+          <div class="t-date">2023 — 2027 (Expected)</div>
+        </div>
+        <div class="t-sub">B.Tech (Hons), Production and Industrial Engineering</div>
+        <div class="t-meta"><span class="chip">CGPA 8.10 / 10</span><span class="chip">Reg. ID 2023UGPI038</span><span class="chip">Institute of National Importance, MHRD</span></div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-dot"></div>
+        <div class="t-head">
+          <h3 class="t-title">St. Karen's Secondary School, Patna</h3>
+          <div class="t-date">2022</div>
+        </div>
+        <div class="t-sub">Senior Secondary (XII) — CBSE</div>
+        <div class="t-meta"><span class="chip">81.2%</span></div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-dot"></div>
+        <div class="t-head">
+          <h3 class="t-title">St. Karen's Secondary School, Patna</h3>
+          <div class="t-date">2020</div>
+        </div>
+        <div class="t-sub">Secondary (X) — CBSE</div>
+        <div class="t-meta"><span class="chip">93.8%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sheet-label">CAPABILITIES</div>
+    <h2 class="section-title reveal">Tools &amp; disciplines</h2>
+    <p class="section-sub reveal">Grouped by how I actually use them — engineering fundamentals, applied analytics, and optimization tooling.</p>
+
+    <div class="skills-grid">
+      <div class="card skill-card reveal">
+        <h4>Core Engineering &amp; Management</h4>
+        <div class="tag-cloud">
+          <span class="tag">Manufacturing Processes</span><span class="tag">Supply Chain Management</span>
+          <span class="tag">Operations Research</span><span class="tag">Production Management</span>
+          <span class="tag">Digital Manufacturing</span><span class="tag">Lean Manufacturing</span><span class="tag">Lean Six Sigma</span>
+        </div>
+      </div>
+      <div class="card skill-card reveal">
+        <h4>Technical &amp; Analytics</h4>
+        <div class="tag-cloud">
+          <span class="tag">MS Excel</span><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">Python</span>
+        </div>
+      </div>
+      <div class="card skill-card reveal">
+        <h4>Optimization &amp; Simulation</h4>
+        <div class="tag-cloud">
+          <span class="tag">IBM CPLEX</span><span class="tag">AnyLogistix</span><span class="tag">MILP Modeling</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sheet-label">EXPERIENCE</div>
+    <h2 class="section-title reveal">Industrial training</h2>
+    <p class="section-sub reveal">Internship and vocational training — from the control room to the shop floor, read like process spec sheets.</p>
+
+    <div class="spec-sheet reveal card" style="margin-bottom:26px;">
+      <div class="spec-head">
+        <h3>Jindal Steel Limited — Angul, Odisha</h3>
+        <span>INTERNSHIP · JUN 2026 — JUL 2026</span>
+      </div>
+      <div class="spec-body">
+        <p>Developed a web-based Management Information System (MIS) for Blast Furnace&ndash;2, monitoring and analysing 40+ operational parameters from daily and monthly production data. Automated KPI visualization, trend analysis, and operational reporting to reduce dependence on manual Excel-based reviews, and recommended real-time plant data integration, standardized MIS formats, centralized departmental reporting, and shift-wise performance monitoring.</p>
+        <div class="metric-row">
+          <div class="metric"><span class="from">40<span class="to">+</span></span><span class="m-label">Blast furnace parameters monitored</span></div>
+          <div class="metric"><span class="from">11</span><span class="m-label">Functional dashboard modules</span></div>
+          <div class="metric"><span class="from">Excel</span><span class="arrow">→</span><span class="to">Automated</span><span class="m-label">KPI &amp; trend reporting</span></div>
+        </div>
+        <div class="exposure-row">
+          <span class="chip">MIS Development</span><span class="chip">Dashboarding</span><span class="chip">KPI Visualization</span><span class="chip">Predictive Analytics</span><span class="chip">Sustainability Reporting</span><span class="chip">Blast Furnace Operations</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="spec-sheet reveal card">
+      <div class="spec-head">
+        <h3>Tega McNally Minerals Limited</h3>
+        <span>VOCATIONAL TRAINING · JUN 2025 — JUL 2025</span>
+      </div>
+      <div class="spec-body">
+        <p>Formerly McNally Sayaji Engineering Limited. Completed a project optimizing the machinability of the Integral Pinion Shaft for a Ball Mill, working across Production Planning &amp; Control, R&amp;D, fabrication, machining, assembly, and the tool room.</p>
+        <div class="metric-row">
+          <div class="metric"><span class="from">Cycle Time</span><span class="m-label">40% reduction via CNC process improvements</span></div>
+          <div class="metric"><span class="from">1.4 µm</span><span class="arrow">→</span><span class="to">0.48 µm</span><span class="m-label">Surface Roughness (Ra)</span></div>
+          <div class="metric"><span class="from">Outcome</span><span class="m-label">Improved product life &amp; performance</span></div>
+        </div>
+
+        <div class="ba-wrap">
+          <div class="ba-label-row"><span>Drag to compare surface finish</span><span>Integral Pinion Shaft, Ball Mill</span></div>
+          <div class="ba-slider" id="baSlider">
+            <div class="ba-layer ba-after">
+              <span class="ba-tag">AFTER · Ra <b>0.48 µm</b></span>
+            </div>
+            <div class="ba-layer ba-before" id="baBefore">
+              <span class="ba-tag">BEFORE · Ra <b>1.4 µm</b></span>
+            </div>
+            <div class="ba-handle" id="baHandle"><div class="ba-grip"><svg class="icon" width="14" height="14" style="stroke:#04121a"><use href="#i-hash"/></svg></div></div>
+            <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Compare before and after surface finish">
+          </div>
+        </div>
+
+        <div class="exposure-row">
+          <span class="chip">PPC</span><span class="chip">R&amp;D</span><span class="chip">Fabrication</span><span class="chip">CNC Machining</span><span class="chip">Assembly</span><span class="chip">Tool Room</span><span class="chip">Technical Drawings</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sheet-label">PROJECTS</div>
+    <h2 class="section-title reveal">Research &amp; applied projects</h2>
+    <p class="section-sub reveal">Industrial MIS development and optimization-driven work in logistics and supply chain.</p>
+
+    <div class="projects-grid">
+      <div class="card proj-card proj-featured reveal">
+        <div class="proj-top"><div class="proj-icon">BF2</div><div class="proj-status blue">Featured · Internship</div></div>
+        <h3 class="proj-title">Automated MIS Dashboard for Blast Furnace&ndash;2 Operations — Jindal Steel</h3>
+        <div class="proj-desc">A web-based Management Information System built during my internship at Jindal Steel Limited (Angul, Odisha) to monitor and analyse 40+ blast furnace operational parameters from daily and monthly production data — replacing manual Excel-based reviews with automated KPI visualization, trend analysis, and operational reporting.</div>
+        <div class="metric-row">
+          <div class="metric"><span class="from">40<span class="to">+</span></span><span class="m-label">Operational parameters</span></div>
+          <div class="metric"><span class="from">11</span><span class="m-label">Functional modules</span></div>
+          <div class="metric"><span class="from">Manual</span><span class="arrow">→</span><span class="to">Automated</span><span class="m-label">Reporting workflow</span></div>
+        </div>
+        <div class="proj-tools"><span class="chip">MIS Development</span><span class="chip">Interactive Dashboard</span><span class="chip">KPI Automation</span><span class="chip">Jun 2026 — Jul 2026</span></div>
+        <div class="proj-actions">
+          <a class="btn btn-primary btn-sm" href="https://github.com/Chanchal-2601/BF-2_MIS_Dashboard" target="_blank" rel="noopener">View Dashboard <svg class="icon" width="13" height="13"><use href="#i-external"/></svg></a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/Chanchal-2601/BF-2_MIS_Dashboard" target="_blank" rel="noopener">Source <svg class="icon" width="13" height="13"><use href="#i-github"/></svg></a>
+        </div>
+        <button class="expand-btn" data-target="pd-1">View case study <svg class="icon" width="13" height="13"><use href="#i-up"/></svg></button>
+        <div class="proj-detail" id="pd-1">
+          <div class="proj-detail-inner">
+            <div class="pd-row"><b>Problem</b><p>Blast furnace performance reviews depended on manual, Excel-based analysis of daily and monthly production data, slowing interpretation and limiting centralized visibility across departments.</p></div>
+            <div class="pd-row"><b>Solution</b><p>An interactive dashboard with 11 functional modules covering production, raw materials, process parameters, fuel consumption, hot metal &amp; slag, predictive analytics, sustainability, and reporting — with automated KPI visualization and trend analysis across 40+ parameters.</p></div>
+            <div class="pd-row"><b>Recommendations Delivered</b><p>Real-time plant data integration, standardized MIS formats, centralized departmental reporting, and shift-wise performance monitoring.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card proj-card reveal">
+        <div class="proj-top"><div class="proj-icon">IoT</div><div class="proj-status">Ongoing</div></div>
+        <h3 class="proj-title">Real-Time IoT-Enabled Smart Logistics Optimization Framework</h3>
+        <div class="proj-desc">A research framework integrating IoT, mathematical optimization, and machine learning to maximize truck utilization, profit per kilometre, and routing efficiency — while minimizing transportation cost, delivery delays, and carbon emissions.</div>
+        <div class="proj-tools"><span class="chip">IBM CPLEX</span><span class="chip">anyLogistix</span><span class="chip">MILP</span><span class="chip">Aug 2025 — Present</span></div>
+        <button class="expand-btn" data-target="pd-2">View details <svg class="icon" width="13" height="13"><use href="#i-up"/></svg></button>
+        <div class="proj-detail" id="pd-2">
+          <div class="proj-detail-inner">
+            <div class="pd-row"><b>Decision Model</b><p>A Global Route Score (GRS)-based model that dynamically selects optimal outbound and backhaul routes using real-time cargo capacity (volume &amp; weight), traffic conditions, operational costs, and delivery constraints.</p></div>
+            <div class="pd-row"><b>IoT Sensing</b><p>Proposed cargo sensing system using stereo depth cameras and load sensors for live capacity estimation.</p></div>
+            <div class="pd-row"><b>Sustainability</b><p>Carbon emission and carbon-credit optimization to support sustainable, intelligent freight transportation.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card proj-card reveal">
+        <div class="proj-top"><div class="proj-icon">HR</div><div class="proj-status">Grant-Funded</div></div>
+        <h3 class="proj-title">Highway Runners</h3>
+        <div class="proj-desc">A data-driven logistics model optimizing truck loads to reduce carbon footprint and enhance supply chain efficiency — awarded the IIPA-II (Institute Innovation Project Assistance) grant.</div>
+        <div class="proj-tools"><span class="chip">Logistics Optimization</span><span class="chip">IIPA-II Grant</span><span class="chip">2025</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEADERSHIP ============ -->
+<section id="leadership">
+  <div class="wrap">
+    <div class="sheet-label">LEADERSHIP</div>
+    <h2 class="section-title reveal">Positions of responsibility</h2>
+    <p class="section-sub reveal">Content, sponsorship, and cross-team coordination roles at NIT Jamshedpur.</p>
+
+    <div class="lead-grid">
+      <div class="card lead-card reveal">
+        <div class="lead-num">01</div>
+        <div>
+          <h3 class="lead-title">Head of Content</h3>
+          <div class="lead-org">Unnat Bharat Abhiyan (UBA), NIT Jamshedpur</div>
+          <div class="lead-date">JUN 2025 — PRESENT</div>
+          <div class="lead-desc">Organized two flagship RCI-level events plus several smaller ones. Owned all content responsibilities — script writing, press releases, and annual reports — to ensure effective team representation.</div>
+        </div>
+      </div>
+      <div class="card lead-card reveal">
+        <div class="lead-num">02</div>
+        <div>
+          <h3 class="lead-title">Corporate Affairs Coordinator</h3>
+          <div class="lead-org">Society of Production and Industrial Engineering</div>
+          <div class="lead-date">JAN 2025 — FEB 2025</div>
+          <div class="lead-desc">Secured sponsorships from Bajaj Chetak and iQuanta for Prodyog 2025, and managed PR activity to boost event visibility.</div>
+        </div>
+      </div>
+      <div class="card lead-card reveal">
+        <div class="lead-num">03</div>
+        <div>
+          <h3 class="lead-title">Joint Core — Corporate Affairs</h3>
+          <div class="lead-org">All India Inter NIT Sports Meet</div>
+          <div class="lead-date">SEP 2025 — NOV 2025</div>
+          <div class="lead-desc">Secured Bajaj Chetak and Frozen Fire as event partners. Managed planning through execution for 26 participating teams across 26 NITs, coordinating logistics, scheduling, and on-ground operations.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements">
+  <div class="wrap">
+    <div class="sheet-label">ACHIEVEMENTS</div>
+    <h2 class="section-title reveal">Recognition &amp; grants</h2>
+
+    <div class="ach-grid">
+      <div class="card ach-card reveal">
+        <div class="ach-icon"><svg class="icon" width="22" height="22" style="stroke:#fff"><use href="#i-trophy"/></svg></div>
+        <div>
+          <h3 class="ach-title">2nd Runner-Up — National-Level Mock Stock Trading Competition</h3>
+          <div class="ach-desc">Conducted with StockGro at NIT Jamshedpur.</div>
+          <span class="ach-date">APRIL 2024</span>
+        </div>
+      </div>
+      <div class="card ach-card reveal">
+        <div class="ach-icon"><svg class="icon" width="22" height="22" style="stroke:#fff"><use href="#i-gem"/></svg></div>
+        <div>
+          <h3 class="ach-title">IIPA-II Grant Recipient — Institute Innovation Project Assistance</h3>
+          <div class="ach-desc">Awarded for developing Highway Runners — a data-driven logistics model optimizing truck loads to reduce carbon footprint and enhance supply chain efficiency.</div>
+          <span class="ach-date">2025</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sheet-label">CONTACT</div>
+    <h2 class="section-title reveal">Let's talk</h2>
+    <p class="section-sub reveal">Open to internships, full-time roles, and collaboration on operations &amp; supply chain problems.</p>
+
+    <div class="contact-grid">
+      <div class="reveal contact-panel">
+        <div class="sheet-label" style="padding:16px 16px 0;">Contact Details</div>
+        <div class="contact-list">
+          <a class="contact-row" href="mailto:2023ugpi038@nitjsr.ac.in">
+            <div class="c-icon"><svg class="icon" width="17" height="17"><use href="#i-mail"/></svg></div>
+            <div><div class="c-label">Institute Email</div><div class="c-value">2023ugpi038@nitjsr.ac.in</div></div>
+            <button class="copy-btn" type="button" data-copy="2023ugpi038@nitjsr.ac.in" aria-label="Copy email"><svg class="icon" width="14" height="14"><use href="#i-copy"/></svg></button>
+          </a>
+          <a class="contact-row" href="mailto:chanchal786tara@gmail.com">
+            <div class="c-icon"><svg class="icon" width="17" height="17"><use href="#i-mail"/></svg></div>
+            <div><div class="c-label">Personal Email</div><div class="c-value">chanchal786tara@gmail.com</div></div>
+            <button class="copy-btn" type="button" data-copy="chanchal786tara@gmail.com" aria-label="Copy personal email"><svg class="icon" width="14" height="14"><use href="#i-copy"/></svg></button>
+          </a>
+          <a class="contact-row" href="https://www.linkedin.com/in/chanchalkumarmandal" target="_blank" rel="noopener">
+            <div class="c-icon">in</div>
+            <div><div class="c-label">LinkedIn</div><div class="c-value">Chanchal Kumar Mandal</div></div>
+          </a>
+          <a class="contact-row" href="https://github.com/Chanchal-2601" target="_blank" rel="noopener">
+            <div class="c-icon"><svg class="icon" width="17" height="17"><use href="#i-github"/></svg></div>
+            <div><div class="c-label">GitHub</div><div class="c-value">Chanchal-2601</div></div>
+          </a>
+          <div class="contact-row">
+            <div class="c-icon"><svg class="icon" width="17" height="17"><use href="#i-pin"/></svg></div>
+            <div><div class="c-label">Institution</div><div class="c-value">NIT Jamshedpur, Jharkhand</div></div>
+          </div>
+          <a class="contact-row" href="Chanchal-Kumar-Mandal-Resume.pdf" download>
+            <div class="c-icon"><svg class="icon" width="17" height="17"><use href="#i-download"/></svg></div>
+            <div><div class="c-label">Resume</div><div class="c-value">Download PDF</div></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <form id="contactForm">
+          <div class="form-group"><label for="cName">Name</label><input id="cName" type="text" required placeholder="Your name"></div>
+          <div class="form-group"><label for="cEmail">Email</label><input id="cEmail" type="email" required placeholder="you@example.com"></div>
+          <div class="form-group"><label for="cMsg">Message</label><textarea id="cMsg" required placeholder="What would you like to discuss?"></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message <svg class="icon" width="14" height="14"><use href="#i-arrow"/></svg></button>
+          <div id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div class="logo">CK<span>M</span></div>
+    <div class="footer-links"><a href="#about">About</a><a href="#projects">Projects</a><a href="https://github.com/Chanchal-2601" target="_blank" rel="noopener">GitHub</a><a href="Chanchal-Kumar-Mandal-Resume.pdf" download>Resume</a><a href="#contact">Contact</a></div>
+    <div class="footer-note">© <span id="year"></span> Chanchal Kumar Mandal · Built with intent, not a template.</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Back to top"><svg class="icon" width="18" height="18"><use href="#i-up"/></svg></button>
+
+<script>
+(function(){
+  // ---- Loader boot sequence ----
+  var logEl = document.getElementById('loaderLog');
+  var lines = ['INITIALIZING PRODUCTION SYSTEM…','CALIBRATING SENSORS… OK','LOADING SUPPLY CHAIN MODULES… OK','SYSTEM READY'];
+  var li = 0;
+  var logTimer = setInterval(function(){
+    li++;
+    if(li < lines.length){ logEl.textContent = lines[li]; }
+    else { clearInterval(logTimer); }
+  }, 450);
+  window.addEventListener('load', function(){
+    setTimeout(function(){ document.getElementById('loader').classList.add('hide'); }, 700);
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // ---- Scroll progress + header + back-to-top ----
+  var header = document.getElementById('siteHeader');
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    var st = window.scrollY;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (st/h)*100 : 0) + '%';
+    header.classList.toggle('scrolled', st > 40);
+    toTop.classList.toggle('show', st > 600);
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  // ---- Mobile menu ----
+  var menuBtn = document.getElementById('menuBtn'), closeBtn = document.getElementById('closeBtn');
+  var panel = document.getElementById('mobilePanel'), scrim = document.getElementById('scrim');
+  function closeMenu(){ panel.classList.remove('open'); scrim.classList.remove('show'); }
+  menuBtn.addEventListener('click', function(){ panel.classList.add('open'); scrim.classList.add('show'); });
+  closeBtn.addEventListener('click', closeMenu);
+  scrim.addEventListener('click', closeMenu);
+  document.querySelectorAll('.mobile-panel a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+
+  // ---- Theme toggle ----
+  var themeToggle = document.getElementById('themeToggle');
+  var htmlEl = document.documentElement;
+  themeToggle.addEventListener('click', function(){
+    var isDark = htmlEl.getAttribute('data-theme') === 'dark';
+    htmlEl.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    themeToggle.innerHTML = '<svg class="icon" width="16" height="16"><use href="#' + (isDark ? 'i-sun' : 'i-moon') + '"/></svg>';
+  });
+
+  // ---- Active nav link ----
+  var navLinks = document.querySelectorAll('[data-nav]');
+  var sections = document.querySelectorAll('section[id]');
+  var navObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        navLinks.forEach(function(l){ l.classList.remove('active'); });
+        document.querySelectorAll('[data-nav][href="#'+entry.target.id+'"]').forEach(function(l){ l.classList.add('active'); });
+      }
+    });
+  }, {rootMargin:'-45% 0px -45% 0px'});
+  sections.forEach(function(s){ navObserver.observe(s); });
+
+  // ---- Scroll reveal ----
+  var revealObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry, i){
+      if(entry.isIntersecting){
+        entry.target.style.transitionDelay = (i % 6) * 70 + 'ms';
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(function(el){ revealObserver.observe(el); });
+
+  // ---- Typing animation ----
+  var phrases = ['Production & Industrial Engineering Undergraduate','MIS & BI Dashboard Development','Supply Chain & Logistics Optimization','Power BI · Python · SQL · IBM CPLEX'];
+  var typeEl = document.getElementById('typeText');
+  var pIndex=0, cIndex=0, deleting=false;
+  function typeLoop(){
+    var current = phrases[pIndex];
+    if(!deleting){ cIndex++; typeEl.textContent = current.slice(0,cIndex);
+      if(cIndex===current.length){ deleting=true; setTimeout(typeLoop,1600); return; }
+    } else { cIndex--; typeEl.textContent = current.slice(0,cIndex);
+      if(cIndex===0){ deleting=false; pIndex=(pIndex+1)%phrases.length; }
+    }
+    setTimeout(typeLoop, deleting?28:48);
+  }
+  typeLoop();
+
+  // ---- Plain counters ----
+  var counted = new WeakSet();
+  var countObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting && !counted.has(entry.target)){
+        counted.add(entry.target);
+        var target = parseFloat(entry.target.getAttribute('data-count'));
+        var duration=1400, startTime=null;
+        function step(ts){
+          if(!startTime) startTime=ts;
+          var p = Math.min((ts-startTime)/duration,1);
+          entry.target.textContent = Math.floor(target*p);
+          if(p<1) requestAnimationFrame(step); else entry.target.textContent = target;
+        }
+        requestAnimationFrame(step);
+      }
+    });
+  }, {threshold:0.6});
+  document.querySelectorAll('[data-count]').forEach(function(c){ countObserver.observe(c); });
+
+  // ---- Gauges (ring + number) ----
+  var gaugeCounted = new WeakSet();
+  var gaugeObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting && !gaugeCounted.has(entry.target)){
+        gaugeCounted.add(entry.target);
+        var wrap = entry.target;
+        var fill = wrap.querySelector('.gauge-fill');
+        var numEl = wrap.querySelector('.g-num');
+        var value = parseFloat(fill.getAttribute('data-value'));
+        var max = parseFloat(fill.getAttribute('data-max'));
+        var circumference = 314.159;
+        var targetOffset = circumference - (value/max)*circumference;
+        var duration=1400, startTime=null;
+        var isDecimal = value % 1 !== 0;
+        function step(ts){
+          if(!startTime) startTime=ts;
+          var p = Math.min((ts-startTime)/duration,1);
+          var eased = 1 - Math.pow(1-p,3);
+          fill.style.strokeDashoffset = circumference - eased*(circumference-targetOffset);
+          var currentVal = value*eased;
+          numEl.textContent = isDecimal ? currentVal.toFixed(2) : Math.floor(currentVal);
+          if(p<1) requestAnimationFrame(step); else numEl.textContent = isDecimal ? value.toFixed(2) : value;
+        }
+        requestAnimationFrame(step);
+      }
+    });
+  }, {threshold:0.6});
+  document.querySelectorAll('.gauge-ring-wrap').forEach(function(g){ gaugeObserver.observe(g); });
+
+  // ---- Contact form (mailto) ----
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value;
+    var email = document.getElementById('cEmail').value;
+    var msg = document.getElementById('cMsg').value;
+    var subject = encodeURIComponent('Portfolio inquiry from ' + name);
+    var body = encodeURIComponent(msg + '\n\n— ' + name + ' (' + email + ')');
+    window.location.href = 'mailto:2023ugpi038@nitjsr.ac.in?subject=' + subject + '&body=' + body;
+    document.getElementById('formStatus').textContent = 'Opening your email client…';
+  });
+
+  // ---- Toast ----
+  var toastEl = document.getElementById('toast'), toastMsg = document.getElementById('toastMsg'), toastTimer;
+  function showToast(msg){
+    toastMsg.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // ---- Copy to clipboard ----
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      var val = btn.getAttribute('data-copy');
+      if(navigator.clipboard){ navigator.clipboard.writeText(val).then(function(){ showToast('Copied ' + val); }); }
+      else { showToast(val); }
+    });
+  });
+
+  // ---- Expandable project cards ----
+  document.querySelectorAll('.expand-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.getAttribute('data-target'));
+      var isOpen = target.classList.toggle('open');
+      btn.classList.toggle('open', isOpen);
+      btn.firstChild.textContent = isOpen ? 'Hide details ' : 'View details ';
+    });
+  });
+
+  // ---- Before / after surface finish slider ----
+  var baSlider = document.getElementById('baSlider'), baBefore = document.getElementById('baBefore'),
+      baHandle = document.getElementById('baHandle'), baRange = document.getElementById('baRange');
+  function setBA(pct){
+    pct = Math.max(0, Math.min(100, pct));
+    baBefore.style.clipPath = 'inset(0 ' + (100-pct) + '% 0 0)';
+    baHandle.style.left = pct + '%';
+    baRange.value = pct;
+  }
+  baRange.addEventListener('input', function(){ setBA(parseFloat(baRange.value)); });
+  baSlider.addEventListener('mousemove', function(e){
+    if(e.buttons !== 1) return;
+    var r = baSlider.getBoundingClientRect();
+    setBA(((e.clientX - r.left)/r.width)*100);
+  });
+  baSlider.addEventListener('touchmove', function(e){
+    var r = baSlider.getBoundingClientRect();
+    var x = e.touches[0].clientX;
+    setBA(((x - r.left)/r.width)*100);
+  });
+  setBA(50);
+
+  // ---- Skill tag → project cross-highlight ----
+  document.querySelectorAll('#skills .tag').forEach(function(tag){
+    tag.addEventListener('click', function(){
+      var term = tag.textContent.trim().toLowerCase();
+      var matched = false;
+      document.querySelectorAll('.proj-card').forEach(function(card){
+        var text = card.textContent.toLowerCase();
+        if(text.indexOf(term) !== -1){
+          matched = true;
+          document.getElementById('projects').scrollIntoView({behavior:'smooth', block:'center'});
+          card.classList.remove('pulse-highlight'); void card.offsetWidth; card.classList.add('pulse-highlight');
+        }
+      });
+      if(!matched) showToast('No linked project for "' + tag.textContent.trim() + '" yet');
+    });
+  });
+
+  // ---- Command palette ----
+  var commands = [
+    {label:'Go to About', tag:'section', target:'#about', icon:'i-hash'},
+    {label:'Go to Education', tag:'section', target:'#education', icon:'i-cap'},
+    {label:'Go to Skills', tag:'section', target:'#skills', icon:'i-hash'},
+    {label:'Go to Experience', tag:'section', target:'#experience', icon:'i-hash'},
+    {label:'Go to Projects', tag:'section', target:'#projects', icon:'i-hash'},
+    {label:'Go to Leadership', tag:'section', target:'#leadership', icon:'i-hash'},
+    {label:'Go to Achievements', tag:'section', target:'#achievements', icon:'i-trophy'},
+    {label:'Go to Contact', tag:'section', target:'#contact', icon:'i-mail'},
+    {label:'Toggle theme', tag:'action', action:'theme', icon:'i-moon'},
+    {label:'Copy email address', tag:'action', action:'copyEmail', icon:'i-copy'},
+    {label:'Copy personal email', tag:'action', action:'copyPersonal', icon:'i-copy'},
+    {label:'Download resume', tag:'link', target:'Chanchal-Kumar-Mandal-Resume.pdf', icon:'i-download'},
+    {label:'Open LinkedIn', tag:'link', target:'https://www.linkedin.com/in/chanchalkumarmandal', icon:'i-arrow'},
+    {label:'Open GitHub', tag:'link', target:'https://github.com/Chanchal-2601', icon:'i-github'},
+    {label:'View BF-2 Dashboard repo', tag:'link', target:'https://github.com/Chanchal-2601/BF-2_MIS_Dashboard', icon:'i-external'},
+    {label:'Send an email', tag:'link', target:'mailto:2023ugpi038@nitjsr.ac.in', icon:'i-mail'}
+  ];
+  var cmdOverlay = document.getElementById('cmdOverlay'), cmdInput = document.getElementById('cmdInput'),
+      cmdList = document.getElementById('cmdList'), cmdTrigger = document.getElementById('cmdTrigger');
+  var cmdActiveIndex = 0, cmdFiltered = commands.slice();
+
+  function renderCmd(){
+    cmdList.innerHTML = '';
+    if(cmdFiltered.length === 0){ cmdList.innerHTML = '<div class="cmd-empty">No matching commands</div>'; return; }
+    cmdFiltered.forEach(function(cmd, i){
+      var item = document.createElement('div');
+      item.className = 'cmd-item' + (i === cmdActiveIndex ? ' active' : '');
+      item.innerHTML = '<div class="cmd-left"><div class="cmd-icon"><svg class="icon" width="15" height="15"><use href="#'+cmd.icon+'"/></svg></div><span class="label">'+cmd.label+'</span></div><span class="cmd-tag">'+cmd.tag+'</span>';
+      item.addEventListener('click', function(){ runCmd(cmd); });
+      cmdList.appendChild(item);
+    });
+  }
+  function runCmd(cmd){
+    if(cmd.tag === 'section'){ document.querySelector(cmd.target).scrollIntoView({behavior:'smooth'}); }
+    else if(cmd.tag === 'link'){ window.open(cmd.target, cmd.target.indexOf('mailto') === 0 ? '_self' : '_blank'); }
+    else if(cmd.action === 'theme'){ themeToggle.click(); }
+    else if(cmd.action === 'copyEmail'){ navigator.clipboard && navigator.clipboard.writeText('2023ugpi038@nitjsr.ac.in'); showToast('Copied email'); }
+    else if(cmd.action === 'copyPersonal'){ navigator.clipboard && navigator.clipboard.writeText('chanchal786tara@gmail.com'); showToast('Copied personal email'); }
+    closeCmd();
+  }
+  function openCmd(){
+    cmdOverlay.classList.add('open'); cmdInput.value = ''; cmdFiltered = commands.slice(); cmdActiveIndex = 0;
+    renderCmd(); setTimeout(function(){ cmdInput.focus(); }, 50);
+  }
+  function closeCmd(){ cmdOverlay.classList.remove('open'); }
+  cmdTrigger.addEventListener('click', openCmd);
+  cmdOverlay.addEventListener('click', function(e){ if(e.target === cmdOverlay) closeCmd(); });
+  cmdInput.addEventListener('input', function(){
+    var q = cmdInput.value.toLowerCase();
+    cmdFiltered = commands.filter(function(c){ return c.label.toLowerCase().indexOf(q) !== -1; });
+    cmdActiveIndex = 0; renderCmd();
+  });
+  document.addEventListener('keydown', function(e){
+    if((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k'){ e.preventDefault(); openCmd(); return; }
+    if(!cmdOverlay.classList.contains('open')) return;
+    if(e.key === 'Escape'){ closeCmd(); }
+    else if(e.key === 'ArrowDown'){ e.preventDefault(); cmdActiveIndex = Math.min(cmdActiveIndex+1, cmdFiltered.length-1); renderCmd(); }
+    else if(e.key === 'ArrowUp'){ e.preventDefault(); cmdActiveIndex = Math.max(cmdActiveIndex-1, 0); renderCmd(); }
+    else if(e.key === 'Enter'){ e.preventDefault(); if(cmdFiltered[cmdActiveIndex]) runCmd(cmdFiltered[cmdActiveIndex]); }
+  });
+
+})();
+</script>
+</body>
+</html>
